@@ -5,6 +5,7 @@ export 'src/context.dart';
 export 'src/dialog95.dart';
 export 'src/globals.dart';
 export 'src/menu95.dart';
+export 'src/popup95.dart';
 export 'src/scaffold95.dart';
 export 'src/scrollbar95.dart';
 export 'src/text_field95.dart';

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 final pageTransitions95 = PageTransitionsTheme(builders: {
   for (var platform in TargetPlatform.values)

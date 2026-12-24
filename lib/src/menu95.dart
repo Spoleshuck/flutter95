@@ -1,7 +1,6 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../flutter95.dart';
-import 'globals.dart';
 
 Future<T?> showMenu95<T>(
   BuildContext context,
