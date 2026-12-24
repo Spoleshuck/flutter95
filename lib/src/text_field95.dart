@@ -19,6 +19,7 @@ class TextField95 extends StatefulWidget {
     this.inputFormatters,
     this.autofocus = false,
     this.keyboardType,
+    this.hintText,
   });
 
   final TextEditingController? controller;
@@ -33,6 +34,9 @@ class TextField95 extends StatefulWidget {
   final List<TextInputFormatter>? inputFormatters;
   final TextInputType? keyboardType;
   final bool autofocus;
+
+  /// Placeholder text shown, in gray, while the field is empty.
+  final String? hintText;
 
   @override
   State<TextField95> createState() => _TextField95State();
@@ -56,9 +60,13 @@ class _TextField95State extends State<TextField95> {
                 (widget.multiline
                     ? TextInputType.multiline
                     : TextInputType.text),
-            decoration: const InputDecoration(
+            decoration: InputDecoration(
               isDense: true,
               border: InputBorder.none,
+              hintText: widget.hintText,
+              hintStyle: Flutter95.textStyle.copyWith(
+                color: Flutter95.grays[3],
+              ),
             ),
             cursorColor: Flutter95.black,
             style: Flutter95.textStyle,
